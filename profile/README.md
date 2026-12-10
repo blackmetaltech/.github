@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://blackmetal.tech"><img src="profile/img/banner.webp" alt="BLACKMETAL. Engineering games that replace textbooks." width="100%"></a>
+  <a href="https://blackmetal.tech"><img src="img/banner.webp" alt="BLACKMETAL. Engineering games that replace textbooks." width="100%"></a>
 </p>
 
 <p align="center"><b>Engineering games that replace textbooks.</b><br>
@@ -16,13 +16,13 @@ You learn each subject by doing the work: the physics is simulated, the mistakes
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://grid.blackmetal.tech/"><img src="profile/img/tile-grid.webp" alt="GRID: a power station on an island at night" width="100%"></a><br>
+<a href="https://grid.blackmetal.tech/"><img src="img/tile-grid.webp" alt="GRID: a power station on an island at night" width="100%"></a><br>
 <b><a href="https://grid.blackmetal.tech/">Grid</a></b> · power engineering · <sub>Beta, 1.19.0</sub><br>
 Build a power grid and keep the lights on.<br>
 <sub><a href="https://grid.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/grid/releases/latest">Download</a> · <a href="https://grid.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/grid">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://equilibrium.blackmetal.tech/"><img src="profile/img/tile-equilibrium.webp" alt="EQUILIBRIUM: a distillation column in a plant hall" width="100%"></a><br>
+<a href="https://equilibrium.blackmetal.tech/"><img src="img/tile-equilibrium.webp" alt="EQUILIBRIUM: a distillation column in a plant hall" width="100%"></a><br>
 <b><a href="https://equilibrium.blackmetal.tech/">Equilibrium</a></b> · chemical engineering · <sub>Beta, 0.14.1</sub><br>
 Design and run a chemical plant.<br>
 <sub><a href="https://equilibrium.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/equilibrium/releases/latest">Download</a> · <a href="https://equilibrium.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/equilibrium">Source</a></sub>
@@ -30,13 +30,13 @@ Design and run a chemical plant.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://circuits.blackmetal.tech/"><img src="profile/img/tile-circuits.webp" alt="CIRCUITS: a repair bench with a scope, a meter and a board" width="100%"></a><br>
+<a href="https://circuits.blackmetal.tech/"><img src="img/tile-circuits.webp" alt="CIRCUITS: a repair bench with a scope, a meter and a board" width="100%"></a><br>
 <b><a href="https://circuits.blackmetal.tech/">Circuits</a></b> · electronics · <sub>Beta, 0.7.0</sub><br>
 Repair and build electronics on your own bench.<br>
 <sub><a href="https://circuits.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/circuits/releases/latest">Download</a> · <a href="https://circuits.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/circuits">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://gigawatt.blackmetal.tech/"><img src="profile/img/tile-gigawatt.webp" alt="GIGAWATT: rows of server racks in a datacenter hall" width="100%"></a><br>
+<a href="https://gigawatt.blackmetal.tech/"><img src="img/tile-gigawatt.webp" alt="GIGAWATT: rows of server racks in a datacenter hall" width="100%"></a><br>
 <b><a href="https://gigawatt.blackmetal.tech/">Gigawatt</a></b> · AI datacenters · <sub>Stable, 0.9.5</sub><br>
 Build AI datacenters: power, cooling, networks and the money behind them.<br>
 <sub><a href="https://gigawatt.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/gigawatt/releases/latest">Download</a> · <a href="https://gigawatt.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/gigawatt">Source</a></sub>
@@ -44,7 +44,7 @@ Build AI datacenters: power, cooling, networks and the money behind them.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://spike.blackmetal.tech/"><img src="profile/img/tile-spike.webp" alt="SPIKE: a drawn neuron on paper" width="100%"></a><br>
+<a href="https://spike.blackmetal.tech/"><img src="img/tile-spike.webp" alt="SPIKE: a drawn neuron on paper" width="100%"></a><br>
 <b><a href="https://spike.blackmetal.tech/">Spike</a></b> · neuroscience · <sub>Stable, 0.6.1</sub><br>
 Wire spiking neurons and run a body.<br>
 <sub><a href="https://spike.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/spikes/releases/latest">Download</a> · <a href="https://spike.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/spikes">Source</a></sub>
