@@ -1,91 +1,84 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="profile/img/wordmark-night.svg">
-    <img src="profile/img/wordmark-bone.svg" alt="BLACKMETAL" width="560">
-  </picture>
+  <a href="https://blackmetal.tech"><img src="profile/img/banner.webp" alt="BLACKMETAL. Engineering games that replace textbooks." width="100%"></a>
 </p>
-<p align="center">Engineering games that replace textbooks.<br>
-<a href="https://blackmetal.tech">blackmetal.tech</a> &nbsp;·&nbsp;
-<a href="https://github.com/blackmetaltech/launcher/releases/latest">Get the launcher</a> &nbsp;·&nbsp;
-<a href="https://github.com/orgs/blackmetaltech/repositories">All repositories</a></p>
 
-Each game is an engineering subject you learn by doing the work. The physics is simulated, the
-mistakes are yours, and the numbers on the screen are the ones in the textbook. Five are out in
-the open, on Linux, Windows and macOS; the sixth is in development.
+<p align="center"><b>Engineering games that replace textbooks.</b><br>
+You learn each subject by doing the work: the physics is simulated, the mistakes are yours.</p>
+
+<p align="center">
+<a href="https://blackmetal.tech">Website</a> &nbsp;·&nbsp;
+<a href="https://github.com/blackmetaltech/launcher/releases/latest">Get the launcher</a> &nbsp;·&nbsp;
+<a href="https://github.com/orgs/blackmetaltech/repositories">All repositories</a>
+</p>
+
+## The games
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="http://gigawatt.blackmetal.tech/"><img src="profile/img/gigawatt.webp" alt="GIGAWATT: a datacenter hall with three clusters of racks" width="400"></a>
-<h3><a href="http://gigawatt.blackmetal.tech/">Gigawatt</a> &nbsp;<sub>Stable</sub></h3>
-<p>Build AI datacenters: power, cooling, networks and the money behind them.<br>Linux, Windows, macOS, Android (preview). Version 0.9.5.</p>
-<p>Power and cooling · Network fabrics · Training and inference · Datacenter finance</p>
-<p><a href="http://gigawatt.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/gigawatt/releases/latest">Download</a> · <a href="http://gigawatt.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/gigawatt">Source</a></p>
+<a href="https://grid.blackmetal.tech/"><img src="profile/img/tile-grid.webp" alt="GRID: a power station on an island at night" width="100%"></a><br>
+<b><a href="https://grid.blackmetal.tech/">Grid</a></b> · power engineering · <sub>Beta, 1.19.0</sub><br>
+Build a power grid and keep the lights on.<br>
+<sub><a href="https://grid.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/grid/releases/latest">Download</a> · <a href="https://grid.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/grid">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://spike.blackmetal.tech/"><img src="profile/img/spike.webp" alt="SPIKE" width="400"></a>
-<h3><a href="https://spike.blackmetal.tech/">Spike</a> &nbsp;<sub>Stable</sub></h3>
-<p>Wire spiking neurons and run a body.<br>Linux. Version 0.5.2.</p>
-<p>How neurons fire · Reflexes and rhythms · Diagnosing lesions · Computational neuroscience</p>
-<p><a href="https://spike.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/spikes/releases/latest">Download</a> · <a href="https://spike.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/spikes">Source</a></p>
+<a href="https://equilibrium.blackmetal.tech/"><img src="profile/img/tile-equilibrium.webp" alt="EQUILIBRIUM: a distillation column in a plant hall" width="100%"></a><br>
+<b><a href="https://equilibrium.blackmetal.tech/">Equilibrium</a></b> · chemical engineering · <sub>Beta, 0.14.1</sub><br>
+Design and run a chemical plant.<br>
+<sub><a href="https://equilibrium.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/equilibrium/releases/latest">Download</a> · <a href="https://equilibrium.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/equilibrium">Source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://grid.blackmetal.tech/"><img src="profile/img/grid.webp" alt="GRID" width="400"></a>
-<h3><a href="https://grid.blackmetal.tech/">Grid</a> &nbsp;<sub>Beta</sub></h3>
-<p>Build a power grid and keep the lights on.<br>Linux. Windows and macOS builds are not hand-tested. Version 1.19.0: every job is in 3D, with an idea card before each new idea.</p>
-<p>Ohm&#x27;s law to AC load flow · Voltage and harmonics · Frequency and protection · Dispatch and planning</p>
-<p><a href="https://grid.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/grid/releases/latest">Download</a> · <a href="https://grid.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/grid">Source</a></p>
+<a href="https://circuits.blackmetal.tech/"><img src="profile/img/tile-circuits.webp" alt="CIRCUITS: a repair bench with a scope, a meter and a board" width="100%"></a><br>
+<b><a href="https://circuits.blackmetal.tech/">Circuits</a></b> · electronics · <sub>Beta, 0.7.0</sub><br>
+Repair and build electronics on your own bench.<br>
+<sub><a href="https://circuits.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/circuits/releases/latest">Download</a> · <a href="https://circuits.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/circuits">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://equilibrium.blackmetal.tech/"><img src="profile/img/equilibrium.webp" alt="EQUILIBRIUM" width="400"></a>
-<h3><a href="https://equilibrium.blackmetal.tech/">Equilibrium</a> &nbsp;<sub>Beta</sub></h3>
-<p>Design and run a chemical plant.<br>Linux. Windows and macOS builds are not hand-tested. Version 0.14.1: every job is in the hall, with a concept card before each new idea.</p>
-<p>Mass balances and equilibrium · Kinetics and catalysts · Recycle, purge and safety · Control and hydraulics</p>
-<p><a href="https://equilibrium.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/equilibrium/releases/latest">Download</a> · <a href="https://equilibrium.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/equilibrium">Source</a></p>
+<a href="https://gigawatt.blackmetal.tech/"><img src="profile/img/tile-gigawatt.webp" alt="GIGAWATT: rows of server racks in a datacenter hall" width="100%"></a><br>
+<b><a href="https://gigawatt.blackmetal.tech/">Gigawatt</a></b> · AI datacenters · <sub>Stable, 0.9.5</sub><br>
+Build AI datacenters: power, cooling, networks and the money behind them.<br>
+<sub><a href="https://gigawatt.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/gigawatt/releases/latest">Download</a> · <a href="https://gigawatt.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/gigawatt">Source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://circuits.blackmetal.tech/"><img src="profile/img/circuits.webp" alt="CIRCUITS" width="400"></a>
-<h3><a href="https://circuits.blackmetal.tech/">Circuits</a> &nbsp;<sub>Beta</sub></h3>
-<p>Repair and build electronics on your own bench.<br>Linux and Windows. Version 0.7.0: a new look, six chapters and seven repair jobs on old gadgets.</p>
-<p>Ohm&#x27;s law and power · Dividers and bridges · Capacitors and time constants · Rectifiers and transistors · Op-amps and gadget repair</p>
-<p><a href="https://circuits.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/circuits/releases/latest">Download</a> · <a href="https://circuits.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/circuits">Source</a></p>
+<a href="https://spike.blackmetal.tech/"><img src="profile/img/tile-spike.webp" alt="SPIKE: a drawn neuron on paper" width="100%"></a><br>
+<b><a href="https://spike.blackmetal.tech/">Spike</a></b> · neuroscience · <sub>Stable, 0.6.1</sub><br>
+Wire spiking neurons and run a body.<br>
+<sub><a href="https://spike.blackmetal.tech/">Play</a> · <a href="https://github.com/blackmetaltech/spikes/releases/latest">Download</a> · <a href="https://spike.blackmetal.tech/wiki/">Wiki</a> · <a href="https://github.com/blackmetaltech/spikes">Source</a></sub>
 </td>
-<td width="50%" valign="top">
-<img src="profile/img/loadpath.webp" alt="LOADPATH: a truss bridge over a town square, the load in each member written on it, a job card at the lower left" width="400">
-<h3>Loadpath &nbsp;<sub>Alpha</sub></h3>
-<p>Build structures that stand: trusses, beams, arches and buckling.<br>In development. Three chapters built, no public build yet.</p>
-<p>Forces and free bodies · Trusses · Beams and bending · Buckling</p>
-<p></p>
+<td width="50%" valign="middle" align="center">
+<b><a href="https://github.com/blackmetaltech/launcher">Launcher</a></b><br>
+One window that installs, updates and starts all five games.<br>
+<sub><a href="https://github.com/blackmetaltech/launcher/releases/latest">Download</a> · <a href="https://github.com/blackmetaltech/launcher">Source</a></sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="profile/img/loadpath.webp" alt="LOADPATH: a truss bridge over a town square, the load in each member written on it, a job card at the lower left" width="400">
-<h3>Loadpath &nbsp;<sub>Alpha</sub></h3>
-<p>Build structures that stand: trusses, beams, arches and buckling.<br>In development. Three chapters built, no public build yet.</p>
-<p>Forces and free bodies · Trusses · Beams and bending · Buckling</p>
-<p></p>
-</td>
-<td width="50%" valign="top"><br><sub>Still in the forge: Loadpath, and more.</sub></td>
 </tr>
 </table>
 
-## The launcher
+Versions and platforms are on each game's page. Windows and macOS builds
+are not all hand-tested yet.
 
-<img src="profile/img/launcher.webp" alt="The BLACKMETAL launcher: a black window with one tile per game" width="720" align="right">
+## Get the launcher
 
-One window for every game, on Windows, macOS and Linux, Intel and ARM. It installs the games,
-updates them, puts each one in your applications menu, and takes in games you installed yourself.
+One window for every game. It installs them, keeps them up to date, adds each to your applications menu
+and takes in games you installed yourself. Python and Qt are inside it; nothing else to install.
 
-<a href="https://github.com/blackmetaltech/launcher/releases/latest"><b>Download the launcher</b></a>
-&nbsp;·&nbsp; <a href="https://github.com/blackmetaltech/launcher">Source</a>
+| System | Download |
+|---|---|
+| Windows, Intel or ARM | [blackmetal-launcher-windows-x86_64.zip](https://github.com/blackmetaltech/launcher/releases/latest/download/blackmetal-launcher-windows-x86_64.zip) |
+| macOS, Apple silicon | [blackmetal-launcher-macos-arm64.zip](https://github.com/blackmetaltech/launcher/releases/latest/download/blackmetal-launcher-macos-arm64.zip) |
+| macOS, Intel | [blackmetal-launcher-macos-x86_64.zip](https://github.com/blackmetaltech/launcher/releases/latest/download/blackmetal-launcher-macos-x86_64.zip) |
+| Linux, Intel and AMD | [blackmetal-launcher-linux-x86_64.tar.gz](https://github.com/blackmetaltech/launcher/releases/latest/download/blackmetal-launcher-linux-x86_64.tar.gz) |
+| Linux, ARM64 | [blackmetal-launcher-linux-arm64.tar.gz](https://github.com/blackmetaltech/launcher/releases/latest/download/blackmetal-launcher-linux-arm64.tar.gz) |
 
-<br clear="right">
+All files and checksums: [latest release](https://github.com/blackmetaltech/launcher/releases/latest).
 
----
+## Other things
 
-<a href="https://blackmetal.tech">blackmetal.tech</a> · No cookies, no trackers. Set in Cormorant Garamond and Alegreya Sans (SIL Open Font License).
+- [blackmetal.tech](https://blackmetal.tech): the website, with a page and a wiki for each game
+- [Report a bug or ask for something](https://github.com/blackmetaltech/.github/blob/main/CONTRIBUTING.md): issues are welcome on every game repository
+- [Source of the website](https://github.com/blackmetaltech/site)
+
+<sub>No cookies, no trackers. Set in Cormorant Garamond and Alegreya Sans (SIL Open Font License).</sub>

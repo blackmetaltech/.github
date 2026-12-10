@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in a game or the launcher does not work or is wrong
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Grid
+        - Equilibrium
+        - Circuits
+        - Gigawatt
+        - Spike
+        - Launcher
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: For example 0.14.1. It is in the file name and on the title screen.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Linux
+        - Windows
+        - macOS
+        - Android
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw. The level name and a screenshot help.
+    validations:
+      required: true
